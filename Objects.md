@@ -90,7 +90,7 @@ $client->permissionUpdate($permission);
 
 ## Not Entities. Only receive info from Service
 
-These entities are only returned by the web service.
+These objects are only returned by the web service.
 
 ### SCORecord
 
@@ -115,7 +115,7 @@ foreach ($scoRecords as $scoRecord) {
 }
 ```
 
-### CommonInfo ###
+### CommonInfo
 
 The CommonInfo is only to receive information about the server (the common-info endpoint).
 
