@@ -1,6 +1,6 @@
 # Connection
 
-To access the Adobe Connect you can any library wich implements the ConnectionInterface and returns a ResponseInterface.
+To access the Adobe Connect you can use any library wich implements the ConnectionInterface and returns a ResponseInterface.
 
 The package has one Connection class using CURL.
 
