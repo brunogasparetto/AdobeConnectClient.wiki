@@ -4,7 +4,7 @@ The package use two types of objects to send and receive info from Adobe Connect
 
 ## Entities
 
-Entities are objects with get and set methods and all are arrayable with the toArray method, which returns an associative array formatted as the Adobe Connect API needs.
+Entities are objects with get and set methods and all of them are Arrayable, returning an associative array formatted as the Adobe Connect API needs.
 
 ### SCO
 
@@ -88,7 +88,7 @@ $permission = Permission::instance()
 $client->permissionUpdate($permission);
 ```
 
-## Entities not arrayable
+## Not Entities. Only receive info from Service
 
 These entities are only returned by the web service.
 
