@@ -26,7 +26,6 @@ Some actions accept Filters and Sorters.
 ```php
 use AdobeConnectClient\Connection\Curl\Connection;
 use AdobeConnectClient\Client;
-use AdobeConnectClient\SCO;
 use AdobeConnectClient\Filter;
 use AdobeConnectClient\Sorter;
 
