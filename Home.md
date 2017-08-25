@@ -1,3 +1,5 @@
+# Adobe Connect Client
+
 The Adobe Connect Client is a PHP Library to Adobe Connect API v9.5.4.
 
 The Client actions are the same as [Adobe Connect Endpoints](https://helpx.adobe.com/adobe-connect/webservices/topics/action-reference.html), but in camelCase.
